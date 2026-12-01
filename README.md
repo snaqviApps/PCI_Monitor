@@ -14,7 +14,8 @@
 <p align="center">
    <b>Architecture</b>
 <p align="center">
-  <img src="docs/images/architectural_Image.png" alt="PCI_Monitor System Architecture" width="750" />
+   <img src="docs/images/architectural_Image.png" alt="PCI_Monitor System Architecture" />
+  <!-- <img src="docs/images/architectural_Image.png" alt="PCI_Monitor System Architecture" /> -->
 </p>
 <br>
 
