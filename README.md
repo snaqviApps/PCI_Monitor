@@ -11,10 +11,12 @@
 
 ## 🚀 Visuals & Demo
 
-### 
-| Architecture |
-| :---------------------------------------: |
-| <img width="495" height="277" alt="Screenshot 2026-11-30 at 10 22 04 PM" src="https://github.com/user-attachments/assets/fbd14f53-8912-4fbe-b40c-2d8b1ceb78dd" /> |
+<p align="center">
+   <b>Architecture</b>
+<p align="center">
+  <img src="docs/images/architectural_Image.png" alt="PCI_Monitor System Architecture" width="750" />
+</p>
+<br>
 
 
 ### Dual-Mode Differential Analysis Views
